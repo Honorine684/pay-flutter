@@ -2,8 +2,6 @@
 
 Application mobile Flutter de portefeuille : inscription, cartes bancaires virtuelles et envoi d'argent, avec stockage local SQLite.
 
-![Aperçu de Pay](docs/screenshot.png)
-
 ## Fonctionnalités
 
 - Inscription et connexion avec validation de l'e-mail et du mot de passe, session conservée sur l'appareil
